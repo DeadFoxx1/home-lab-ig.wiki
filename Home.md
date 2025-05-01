@@ -10,4 +10,4 @@ The plan is to have an nginx reverse proxy and every "service" be accessible fro
 * Must work on arm64 (for raspberry pi support)  
 * Should have a separate docker (network? stack? idk) for isolating each service  
  
-I plan on putting a page for every addition make!  
+I plan on putting a page for every addition made!  
