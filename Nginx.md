@@ -68,7 +68,7 @@ volumes:
       - ./ssl/nginx-selfsigned.key:/etc/ssl/private/nginx-selfsigned.key
 ```
 This mounts the nginx config and self signed ssl certificates.
-> todo: learn alternative to ssl
+> todo: learn alternative for self signed ssl
 
 # Networks:
 ```
