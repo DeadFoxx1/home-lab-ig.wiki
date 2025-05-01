@@ -22,19 +22,9 @@ I based this project on the following sources:
 [Run WeTTY behind nginx](https://butlerx.github.io/wetty/nginx#run-wetty-behind-nginx)  
 as well as countless stack overflow threads  
 
-
-# Setup:
-```sh
-git clone https://github.com/DeadFoxx1/docker-web-ssh.git  
-cd docker-web-ssh
-```
-
-# Run it :3
-```sh
-docker compose up -d
-```
+# Access:
 Nginx is open on port 443 and the ssh client can be accessed using https://hostname/ssh  
-(in my case it was https://raspi.local/ssh because thats what my server's hostname was)  
+(in my case it was https://raspi.local/ssh because that's what my server's hostname was)  
 the user is Dfox (because that meeeee)  
 and the password is just password  
 (both username and password can be easily changed in the docker file btw)
