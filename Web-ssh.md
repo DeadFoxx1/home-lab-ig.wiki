@@ -6,8 +6,7 @@ I looked at guacamole at first but the official image isn't supported for arm64 
 # About:
 A docker network with:   
 [wetty](https://github.com/butlerx/wetty) as the terminal,  
-[openssh](https://github.com/linuxserver/docker-openssh-server) for the ssh server,  
-and a reverse proxy using [nginx](https://hub.docker.com/_/nginx)    
+[openssh](https://github.com/linuxserver/docker-openssh-server) for the ssh server,     
 
 # Note:
 This is an ssh client but it is not a direct access into the ssh of the host machine.  
