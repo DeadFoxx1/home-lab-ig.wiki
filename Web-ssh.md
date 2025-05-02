@@ -1,6 +1,6 @@
 # Web ssh  
 > Defined in ssh.yml:
-```
+```yml
 name: ssh
 
 services:
@@ -40,16 +40,16 @@ networks:
   webssh_network:
 ```
 > docker-compose.yml:
-```
-...
+```yml
+# config...
 networks:
       - webssh_network
-...
+# config...
 include:
   - ssh.yml
 ``` 
 > nginx.conf:
-```
+```nginx
 location /ssh {
       proxy_pass http://wetty:3000/ssh;
     }
