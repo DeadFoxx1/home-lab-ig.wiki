@@ -1,7 +1,7 @@
 # Nginx
 > Defined in docker-compose.yml:
 
-```
+```yml
 name: reverse-proxy
 
 # create proxy container
@@ -18,15 +18,17 @@ services:
     # make sure to add the network for each service
     networks:
       - webssh_network
+      # additional networks...
 
     restart: unless-stopped
 
 # create services to go behind the proxy
 include:
   - ssh.yml
+  # additional .yml...
 ```
 > Configured in nginx.conf:
-```
+```nginx
 events {
 
 }
@@ -40,18 +42,7 @@ http {
     ssl_certificate /etc/ssl/certs/nginx-selfsigned.crt;
     ssl_certificate_key /etc/ssl/private/nginx-selfsigned.key;
 
-    location ^~ /ssh {
-      proxy_pass http://wetty:3000/ssh;
-      proxy_http_version 1.1;
-      proxy_set_header Upgrade $http_upgrade;
-      proxy_set_header Connection "upgrade";
-      proxy_read_timeout 43200000;
-
-      proxy_set_header X-Real-IP $remote_addr;
-      proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-      proxy_set_header Host $http_host;
-      proxy_set_header X-NginX-Proxy true;
-    }
+    # additional config here...
   }
 }
 ```
