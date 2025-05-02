@@ -1,13 +1,69 @@
 # Web ssh  
-I wanted to be able to ssh into my raspberry pi using my phone so I did this!   
-I looked at guacamole at first but the official image isn't supported for arm64 :(  
-(I know there are alternatives but I only wanted ssh anyways so) 
+> Defined in ssh.yml:
+```
+name: ssh
+
+services:
+  ssh-server:
+    image: linuxserver/openssh-server:latest
+    container_name: ssh-server
+    hostname: ssh-server
+    environment:
+      - PUID=1000
+      - PGID=1000
+      - TZ=Etc/UTC
+      - PASSWORD_ACCESS=true
+      - USER_NAME=Dfox
+      - SUDO_ACCESS=false
+      - USER_PASSWORD=password
+    networks:
+      - webssh_network
+    expose:
+      - 2222
+    restart: unless-stopped
+
+  wetty:
+    image: wettyoss/wetty
+    container_name: wetty
+    environment:
+      - SSHHOST=ssh-server
+      - SSHPORT=2222
+      - SSHUSER=Dfox
+      - BASE=/ssh
+    networks:
+      - webssh_network
+    expose:
+      - 3000
+    restart: unless-stopped
+
+networks:
+  webssh_network:
+```
+> docker-compose.yml:
+```
+...
+networks:
+      - webssh_network
+...
+include:
+  - ssh.yml
+``` 
+> nginx.conf:
+```
+location /ssh {
+      proxy_pass http://wetty:3000/ssh;
+    }
+```
 
 # About:
 A docker network with:   
 [wetty](https://github.com/butlerx/wetty) as the terminal,  
 [openssh](https://github.com/linuxserver/docker-openssh-server) for the ssh server,     
 
+# Why tho?  
+I wanted to be able to ssh into my raspberry pi using my phone so I did this!   
+I looked at guacamole at first but the official image isn't supported for arm64 :(  
+(I know there are alternatives but I only wanted ssh anyways so)
 # Note:
 This is an ssh client but it is not a direct access into the ssh of the host machine.  
 To access the host machine you still need to have ssh setup on the host and run ```ssh user@hostmachine```  
