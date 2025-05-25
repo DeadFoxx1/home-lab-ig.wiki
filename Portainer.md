@@ -38,7 +38,7 @@ location /portainer/{
     }
 ```
 # About:
-A docker network with:   
+A docker monitoring panel:   
 [portainer-ce-lts](https://hub.docker.com/r/portainer/portainer-ce)     
 
 # Why tho?  
