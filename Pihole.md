@@ -1,4 +1,4 @@
-# Portainer
+# Pihole
 > Defined in pihole.yml:
 ```yml
 # More info at https://github.com/pi-hole/docker-pi-hole/ and https://docs.pi-hole.net/
@@ -77,3 +77,4 @@ I based this project on the following sources:
 # Access:
 I couldn't for the life of me figure out how to chnage the admin panel access to anything other then http://(server ip)/admin :p  
 Just use the servers ip as the dns server on your device (port 53 is exposed)  
+I eventually changed this using local dns  
