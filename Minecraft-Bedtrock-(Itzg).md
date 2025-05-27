@@ -1,3 +1,4 @@
+# Minecraft
 > Defined in minecraft.yml:
 ```yaml
 name: minecraft
