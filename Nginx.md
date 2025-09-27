@@ -49,7 +49,7 @@ http {
 
 # So what?
 I don't really know what to put for this page so I'm just gonna go through the most notable parts of the docker compose file.  
-(not meant to be a tutorial, but more me just writing down my though process)
+(not meant to be a tutorial, but more me just writing down my thought process)
 
 # Volumes:
 ```
