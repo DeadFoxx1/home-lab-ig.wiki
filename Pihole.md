@@ -75,6 +75,6 @@ I based this project on the following sources:
 [pihole docker hub page](https://hub.docker.com/r/pihole/pihole)    
 [reddit](https://www.reddit.com/r/pihole/comments/7n87y6/figured_out_how_to_use_pihole_in_a_nginx_reverse/)
 # Access:
-I couldn't for the life of me figure out how to chnage the admin panel access to anything other then http://(server ip)/admin :p  
+I couldn't for the life of me figure out how to chnage the admin panel access to anything other than http://(server ip)/admin :p  
 Just use the servers ip as the dns server on your device (port 53 is exposed)  
 I eventually changed this using local dns  
