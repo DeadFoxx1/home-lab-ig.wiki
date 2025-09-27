@@ -49,7 +49,7 @@ Minecraft bedrock server using [itzg-minecraft-server](https://hub.docker.com/r/
 
 # Why tho?  
 Because why would you pay for realms if it's only for your family and you only ever play it on your home network anyways?  
-The pro is no one person has to be online for everyone on the network to ba able to join at any time.  
+The pro is no one person has to be online for everyone on the network to be able to join at any time.  
 Also allows for easier use of 3rd party add-ons on something like the Nintendo [switch](https://github.com/Pugmatt/BedrockConnect).
 # Sources:
 [EULA](https://www.minecraft.net/en-us/usage-guidelines) which this config automatically agrees to (don't sue me plz)  
